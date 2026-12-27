@@ -1,4 +1,4 @@
-# PLP - Project 2 - Cadence
+# Cadence
 
 ## Description
 
